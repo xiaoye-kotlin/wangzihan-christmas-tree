@@ -2,7 +2,9 @@
 
 A single-file Christmas greeting with an animated particle sky, a personal letter, and optional procedural music.
 
-The animation plays automatically in this order: star field → name → heart → Christmas tree. It then stays on the tree. Click the tree or the replay button to watch the sequence again.
+The animation plays automatically in this order: star field → name → heart → Christmas tree. It then stays on the tree. Click the tree itself to watch the sequence again.
+
+The page keeps the visual field intentionally quiet: there is no bottom navigation, stage indicator, corner copy, or replay prompt.
 
 Open `index.html` directly, or view the site on GitHub Pages. No build step, external assets, server, or camera access is required. Sound starts only after pressing the music button.
 
